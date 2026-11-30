@@ -1,4 +1,7 @@
+theme: jekyll-theme-primer
+encoding: UTF-8
+
 exclude:
   - "*.en"
   - "*.tex"
-  - "TugasApkom*.md"
+  - "TugasAplikom*.md"

@@ -1,0 +1,4 @@
+exclude:
+  - "*.en"
+  - "*.tex"
+  - "TugasApkom*.md"
